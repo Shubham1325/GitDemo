@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="4" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-10-27T14:35:01Z" name="Group Tests" finished-at="2026-10-27T14:35:20Z" duration-ms="18519">
+    <groups>
+      <group name="categoryTests">
+        <method signature="Tests.verifyBooksCategory()[pri:0, instance:Automation.tests.Tests@1c5920df]" name="verifyBooksCategory" class="Automation.tests.Tests"/>
+        <method signature="Tests.verifyElectronicsCategory()[pri:0, instance:Automation.tests.Tests@1c5920df]" name="verifyElectronicsCategory" class="Automation.tests.Tests"/>
+      </group> <!-- categoryTests -->
+    </groups>
+    <test started-at="2026-10-27T14:35:01Z" name="Category Tests" finished-at="2026-10-27T14:35:20Z" duration-ms="18519">
+      <class name="Automation.tests.Tests">
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:Automation.tests.Tests@1c5920df]" started-at="2026-10-27T14:35:02Z" name="initializeBrowser" finished-at="2026-10-27T14:35:11Z" duration-ms="8966" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyBooksCategory()[pri:0, instance:Automation.tests.Tests@1c5920df]" started-at="2026-10-27T14:35:11Z" name="verifyBooksCategory" finished-at="2026-10-27T14:35:12Z" duration-ms="1420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBooksCategory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation.tests.Tests@1c5920df]" started-at="2026-10-27T14:35:12Z" name="tearDown" finished-at="2026-10-27T14:35:13Z" duration-ms="630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:Automation.tests.Tests@1c5920df]" started-at="2026-10-27T14:35:13Z" name="initializeBrowser" finished-at="2026-10-27T14:35:17Z" duration-ms="4606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyElectronicsCategory()[pri:0, instance:Automation.tests.Tests@1c5920df]" started-at="2026-10-27T14:35:17Z" name="verifyElectronicsCategory" finished-at="2026-10-27T14:35:19Z" duration-ms="1950" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyElectronicsCategory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Automation.tests.Tests@1c5920df]" started-at="2026-10-27T14:35:19Z" name="tearDown" finished-at="2026-10-27T14:35:20Z" duration-ms="478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Automation.tests.Tests -->
+    </test> <!-- Category Tests -->
+  </suite> <!-- Group Tests -->
+</testng-results>

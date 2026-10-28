@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Group Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Category Tests(failed)">
+    <groups>
+      <run>
+        <include name="categoryTests"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="Automation.tests.Tests">
+        <methods>
+          <include name="verifyBooksCategory"/>
+          <include name="initializeBrowser"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- Automation.tests.Tests -->
+    </classes>
+  </test> <!-- Category Tests(failed) -->
+</suite> <!-- Failed suite [Group Suite] -->

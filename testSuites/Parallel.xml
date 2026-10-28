@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parallel Test" parallel="classes" thread-count="5">
+    <test name="Regression Tests">
+        <classes>
+            <class name="Automation.tests.Tests"/>
+            <class name="Automation.tests.ErrorValidation"/>
+        </classes>
+    </test>
+</suite>

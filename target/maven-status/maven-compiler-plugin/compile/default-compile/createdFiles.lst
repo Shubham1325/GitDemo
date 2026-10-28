@@ -1,0 +1,6 @@
+pageobjects\LoginPage.class
+abstractcomponents\AbstractComponents.class
+pageobjects\CheckoutPage.class
+pageobjects\CartPage.class
+pageobjects\ProductPage.class
+pageobjects\WelcomePage.class
