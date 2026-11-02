@@ -36,6 +36,7 @@ public class Tests extends BaseTestUsingTestng
 	
 	@Test(groups = "categoryTests", retryAnalyzer = utils.Retry.class)
 	public void verifyBooksCategory() {
+		System.out.println("verifyBooksCategory() test method is executing");
 	    WelcomePage welcome = new WelcomePage(driver);
 	    welcome.clickBooks();
 	    Assert.assertTrue(
@@ -46,6 +47,7 @@ public class Tests extends BaseTestUsingTestng
 	
 	@Test(groups = "categoryTests")
 	public void verifyElectronicsCategory() {
+		System.out.println("verifyElectronicsCategory() test method is executing");
 	    WelcomePage welcome = new WelcomePage(driver);
 	    welcome.clickElectronics();
 	    Assert.assertTrue(
