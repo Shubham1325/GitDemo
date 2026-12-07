@@ -61,9 +61,4 @@ public class Listeners extends BaseTestUsingTestng implements ITestListener
 		test.log(Status.INFO,result.getName() + " test skipped");
 	}
 
-	@Override
-	public void onTestFailedButWithinSuccessPercentage(ITestResult result) {
-		// TODO Auto-generated method stub
-
-	}
 }
